@@ -1,3 +1,5 @@
+This page contains guidelines on where to put **configuration for testing**. _NOT_ configuration for `aiosmtpd` itself.
+
 ## In order of preference:
 
 1. `pyproject.toml`
