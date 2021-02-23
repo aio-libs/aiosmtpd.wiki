@@ -4,7 +4,7 @@ This page contains guidelines on where to put **configuration for testing**. _NO
 
 1. `pyproject.toml`
 
-   Some packages may require specifying an `[extra]` flag, e.g., `coverage`.
+   Some packages may require specifying an `[extra]` flag, e.g., `coverage[toml]`.
 
 2. `setup.cfg`
 
