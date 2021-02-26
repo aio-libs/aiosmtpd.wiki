@@ -19,4 +19,6 @@
 
 4. Run `release.py`
 
+   If you choose to NOT do "tag & push" during `release.py`, don't forget to follow up with a "tag & push"; the tag _must_ be an [_annotated tag_](https://git-scm.com/book/en/v2/Git-Basics-Tagging#_annotated_tags), and the push _must_ specify the `--tags` option.
+
 5. Verify that latest doc build on ReadTheDocs is successful
