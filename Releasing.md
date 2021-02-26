@@ -14,8 +14,10 @@
 
 3. Do the following **on local:**
 
-   * Bump Version and Commit; do NOT push
    * Fix `NEWS.rst` and Commit; do NOT push
+   * Bump Version and Commit; do NOT push
+
+   (You can do both in one commit)
 
 4. Push to **your own** repo ONLY, and ask ReadTheDocs to generate a documentation from _your_ repo. Make sure that the docs is built successfully
 
