@@ -10,7 +10,7 @@
 
 1. Make sure all PRs for the release have been merged
 
-2. Make sure the "aiosmtpd CI" GitHub Action completes successfully
+2. Make sure the ["aiosmtpd CI" GitHub Action on "master"](https://github.com/aio-libs/aiosmtpd/actions?query=branch%3Amaster) has completed successfully
 
 3. Do the following **on local:**
 
