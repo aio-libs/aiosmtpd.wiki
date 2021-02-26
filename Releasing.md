@@ -19,19 +19,21 @@
 
    (You can do both in one commit)
 
-4. Push to **your own** repo ONLY, and ask ReadTheDocs to generate a documentation from _your_ repo. Make sure that the docs is built successfully
+4. Run the `qa` and `docs` testenvs one more time
+
+5. Push to **your own** repo ONLY, and ask ReadTheDocs to generate a documentation from _your_ repo. Make sure that the docs is built successfully
 
    Fix any errors; you want the docs to be free of error before releasing.
 
-5. Run `release.py`
+6. Run `release.py`
 
    If you choose to NOT do "tag & push" during `release.py`, don't forget to follow up with a "tag & push"; the tag _must_ be an [_annotated tag_](https://git-scm.com/book/en/v2/Git-Basics-Tagging#_annotated_tags), and the push _must_ specify the `--tags` option.
 
-6. Verify that latest doc build on ReadTheDocs is successful
+7. Verify that latest doc build on ReadTheDocs is successful
 
    If you've done Step 4 properly, this should be okay
 
-7. Create a new [GitHub release](https://github.com/aio-libs/aiosmtpd/releases) on the latest tag, and upload the following files:
+8. Create a new [GitHub release](https://github.com/aio-libs/aiosmtpd/releases) on the latest tag, and upload the following files:
 
    * `aiosmtpd-<version>-py3-none-any.whl`
    * `aiosmtpd-<version>-py3-none-any.whl.asc`
@@ -40,4 +42,4 @@
 
    (All these files should exist in the `dist` subdirectory if you've used `release.py`)
 
-8. (Optional) Announce the release of the new version in the aio-libs Discourse
+9. (Optional) Announce the release of the new version in the aio-libs Discourse
