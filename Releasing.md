@@ -22,6 +22,8 @@
 
 4. Run the `qa` and `docs` testenvs one more time
 
+   Suggested to run `housekeep.py superclean` before testing.
+
 5. Push to **your own** repo ONLY, and ask ReadTheDocs to generate a documentation from _your_ repo. Make sure that the docs is built successfully
 
    Fix any errors; you want the docs to be free of error before releasing.
