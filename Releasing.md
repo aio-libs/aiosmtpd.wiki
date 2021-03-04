@@ -12,8 +12,9 @@
 
 2. Make sure the ["aiosmtpd CI" GitHub Action on "master"](https://github.com/aio-libs/aiosmtpd/actions?query=branch%3Amaster) has completed successfully
 
-3. Do the following **on local:**
+3. Do the following **on local,** do NOT push for any step:
 
+   * (Optional) improve/fix `release.py`; do NOT push
    * Fix `NEWS.rst` and Commit; do NOT push
    * Bump Version and Commit; do NOT push
 
