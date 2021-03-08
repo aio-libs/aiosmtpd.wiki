@@ -28,15 +28,17 @@
 
    Fix any errors; you want the docs to be free of error before releasing.
 
-6. Run `release.py`
+6. Set environment variables as needed by `release.py`
+
+7. Run `release.py`
 
    If you choose to NOT do "tag & push" during `release.py`, don't forget to follow up with a "tag & push" (don't forget that only [_annotated tags_](https://git-scm.com/book/en/v2/Git-Basics-Tagging#_annotated_tags) can be pushed.)
 
-7. Verify that latest doc build on ReadTheDocs is successful
+8. Verify that latest doc build on ReadTheDocs is successful
 
    If you've done Step 4 properly, this should be okay
 
-8. Create a new [GitHub release](https://github.com/aio-libs/aiosmtpd/releases) on the latest tag, and upload the following files:
+9. Create a new [GitHub release](https://github.com/aio-libs/aiosmtpd/releases) on the latest tag, and upload the following files:
 
    * `aiosmtpd-<version>-py3-none-any.whl`
    * `aiosmtpd-<version>-py3-none-any.whl.asc`
@@ -45,4 +47,4 @@
 
    (All these files should exist in the `dist` subdirectory if you've used `release.py`)
 
-9. (Optional) Announce the release of the new version in the aio-libs Discourse
+10. (Optional) Announce the release of the new version in the aio-libs Discourse
